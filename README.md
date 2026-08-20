@@ -1,0 +1,2 @@
+# claude-certified-architect-foundations-certification
+The Claude Certified Architect - Foundations certification validates that practitioners can make informed decisions about tradeoffs when implementing real-world solutions with Claude. It tests foundational knowledge across Claude Code, the Claude Agent SDK, the Claude API, and MCP — the core technologies used to build production-grade applications.
